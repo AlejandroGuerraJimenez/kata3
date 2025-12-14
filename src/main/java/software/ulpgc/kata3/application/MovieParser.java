@@ -1,4 +1,4 @@
-package software.ulpgc.kata3.serializer;
+package software.ulpgc.kata3.application;
 
 import software.ulpgc.kata3.Model.Movie;
 

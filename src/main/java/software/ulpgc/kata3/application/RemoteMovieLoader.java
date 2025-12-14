@@ -1,7 +1,7 @@
-package software.ulpgc.kata3.io;
+package software.ulpgc.kata3.application;
 
 import software.ulpgc.kata3.Model.Movie;
-import software.ulpgc.kata3.serializer.TsvMovieParser;
+import software.ulpgc.kata3.io.MovieLoader;
 
 import java.io.*;
 import java.net.URL;

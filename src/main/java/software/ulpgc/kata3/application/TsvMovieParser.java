@@ -1,4 +1,4 @@
-package software.ulpgc.kata3.serializer;
+package software.ulpgc.kata3.application;
 
 import software.ulpgc.kata3.Model.Movie;
 
@@ -10,7 +10,7 @@ public class TsvMovieParser implements MovieParser {
     }
 
     private Movie from(String[] split) {
-        return new Movie(split[2], toInt(split[7]));
+        return new Movie(split[2],toInt(split[5]), toInt(split[7]));
     }
 
     private int toInt(String s) {
